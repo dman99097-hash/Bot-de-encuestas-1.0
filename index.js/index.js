@@ -5,7 +5,7 @@ const client = new Client({
   intents: [GatewayIntentBits.Guilds]
 });
 
-const CANAL_ENCUESTAS = 'PON_AQUI_EL_ID_DEL_CANAL';
+const CANAL_ENCUESTAS = '1576276280121368617';
 
 const encuestas = [
   {
